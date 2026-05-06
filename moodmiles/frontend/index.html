@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MoodTrip</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Discover Your Perfect Trip 🌍</h1>
+  <p>Travel based on your mood & vibe</p>
+
+  <!-- Mood -->
+  <div class="moods">
+    <button class="mood-btn" data-mood="happy">😄 Happy</button>
+    <button class="mood-btn" data-mood="sad">😔 Sad</button>
+    <button class="mood-btn" data-mood="romantic">❤️ Romantic</button>
+    <button class="mood-btn" data-mood="stressed">😫 Stressed</button>
+    <button class="mood-btn" data-mood="adventurous">🧗 Adventurous</button>
+    <button class="mood-btn" data-mood="chill">🌊 Chill</button>
+  </div>
+
+  <select id="travelType">
+    <option value="">Travel Type</option>
+    <option value="beach">Beach</option>
+    <option value="mountains">Mountains</option>
+    <option value="city">City</option>
+    <option value="nature">Nature</option>
+    <option value="spiritual">Spiritual</option>
+  </select>
+
+  <select id="budget">
+    <option value="low">Low Budget</option>
+    <option value="medium">Medium Budget</option>
+    <option value="luxury">Luxury</option>
+  </select>
+
+  <select id="group">
+    <option value="solo">Solo</option>
+    <option value="couple">Couple</option>
+    <option value="friends">Friends</option>
+    <option value="family">Family</option>
+  </select>
+
+  <textarea id="userText" placeholder="Describe how you're feeling..."></textarea>
+
+  <button id="submit">Find My Trip ✈️</button>
+
+  <div id="loader" class="hidden">Finding your perfect trip...</div>
+  <div id="results"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

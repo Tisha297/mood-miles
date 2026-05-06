@@ -1,0 +1,74 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #2E8B57, #66cdaa);
+  color: white;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.moods {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.mood-btn {
+  background: white;
+  color: #2E8B57;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.mood-btn:hover {
+  box-shadow: 0 0 10px white;
+}
+
+select, textarea {
+  width: 80%;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+#submit {
+  background: white;
+  color: #2E8B57;
+  padding: 12px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 400px;
+  animation: fadeIn 1s ease-in;
+}
+
+img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
